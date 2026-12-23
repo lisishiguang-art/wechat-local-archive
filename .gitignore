@@ -1,0 +1,29 @@
+# 聊天数据库
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+
+# 密钥
+*key*.txt
+key.txt
+*.key
+
+# 数据、缓存与导出结果
+data/
+out/
+export/
+exports/
+private-chats/
+.cache/
+
+# 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 系统文件
+.DS_Store
